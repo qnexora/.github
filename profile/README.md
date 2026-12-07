@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/qnexora/.github/main/assets/qnexora-banner.png" alt="QNexora — Prepare Before It's Urgent" width="760" />
+</p>
+
 # QNexora
 
 Open-source, pure-Rust (`#![deny(unsafe_code)]`) post-quantum cryptography engineering and quantum-exposure auditing for public blockchains.
