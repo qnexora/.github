@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/qnexora/.github/main/assets/qnexora-banner.png" alt="QNexora — Prepare Before It's Urgent" width="760" />
+  <img src="https://raw.githubusercontent.com/qnexora/.github/main/assets/qnexora-banner.png?v=2" alt="QNexora — Prepare Before It's Urgent" width="760" />
 </p>
 
 # QNexora
